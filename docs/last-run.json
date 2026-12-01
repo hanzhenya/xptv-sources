@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-11-30T00:59:31.257Z",
-  "beijingTime": "2026-11-30 08:55",
+  "runAt": "2026-12-01T08:49:37.517Z",
+  "beijingTime": "2026-12-01 16:45",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
   "listOk": 34,
-  "playOk": 11,
+  "playOk": 10,
   "candidates": [
     "4kav",
     "7sefun",
@@ -55,13 +55,12 @@
     "duboku",
     "huangguo",
     "ai",
-    "huya",
     "wwgz"
   ],
-  "added": [
-    "农民影视"
+  "added": [],
+  "removed": [
+    "huya"
   ],
-  "removed": [],
   "skipped": [
     "4kav(排除名单)",
     "madou(排除名单)",
@@ -72,7 +71,6 @@
   "aborted": false,
   "okKeys": [
     "4kav",
-    "7sefun",
     "ai",
     "apple",
     "avdb",
@@ -81,14 +79,15 @@
     "huangguo",
     "kuaikaw",
     "ppnix",
-    "wwgz"
+    "rrmj"
   ],
   "failedStages": {
+    "7sefun": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[\"\"],\"headers\":[{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) C",
     "hdmoli": "getPlayinfo: getPlayinfo 抛异常: ENOTFOUND",
     "huya": "stream: HTTP 403 ",
     "meijumi": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "pandatv": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandalive.co.kr\",\"User-Agent\":\"Mozi",
-    "rrmj": "stream: HTTP 403 ",
+    "wwgz": "stream: HTTP 403 ",
     "yhdm": "stream: HTTP 403 ",
     "zym": "stream: HTTP 连接失败 UND_ERR_SOCKET"
   }
