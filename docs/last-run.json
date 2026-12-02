@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-01T08:49:37.517Z",
-  "beijingTime": "2026-12-01 16:45",
+  "runAt": "2026-12-02T15:25:47.612Z",
+  "beijingTime": "2026-12-02 23:21",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
-  "listOk": 34,
-  "playOk": 10,
+  "listOk": 33,
+  "playOk": 12,
   "candidates": [
     "4kav",
     "7sefun",
@@ -17,6 +17,7 @@
     "hdmoli",
     "huangguo",
     "huya",
+    "iyftv",
     "kuaikaw",
     "meijumi",
     "pandatv",
@@ -24,6 +25,7 @@
     "rrmj",
     "wwgz",
     "yhdm",
+    "zxzj",
     "zym"
   ],
   "skippedPlay": [
@@ -36,12 +38,9 @@
     "hohoj",
     "hkdoll",
     "madou",
-    "missav",
     "naixxzy",
-    "pornhub",
-    "ppp",
     "pppPorn",
-    "xhamster",
+    "ppp",
     "xsjyy"
   ],
   "included": [
@@ -58,9 +57,7 @@
     "wwgz"
   ],
   "added": [],
-  "removed": [
-    "huya"
-  ],
+  "removed": [],
   "skipped": [
     "4kav(排除名单)",
     "madou(排除名单)",
@@ -77,6 +74,8 @@
     "douyu",
     "duboku",
     "huangguo",
+    "huya",
+    "iyftv",
     "kuaikaw",
     "ppnix",
     "rrmj"
@@ -84,11 +83,11 @@
   "failedStages": {
     "7sefun": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[\"\"],\"headers\":[{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) C",
     "hdmoli": "getPlayinfo: getPlayinfo 抛异常: ENOTFOUND",
-    "huya": "stream: HTTP 403 ",
     "meijumi": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "pandatv": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandalive.co.kr\",\"User-Agent\":\"Mozi",
     "wwgz": "stream: HTTP 403 ",
     "yhdm": "stream: HTTP 403 ",
+    "zxzj": "stream: 返回 HTML 而非视频（多为防盗链/需登录/地址失效）",
     "zym": "stream: HTTP 连接失败 UND_ERR_SOCKET"
   }
 }
