@@ -1,10 +1,10 @@
 {
-  "runAt": "2026-12-03T20:04:57.755Z",
-  "beijingTime": "2026-12-04 04:00",
+  "runAt": "2026-12-05T01:31:13.882Z",
+  "beijingTime": "2026-12-05 09:27",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
-  "listOk": 35,
+  "listOk": 34,
   "playOk": 11,
   "candidates": [
     "4kav",
@@ -34,14 +34,13 @@
     "alist_xiaoya",
     "avtoday",
     "beeg",
-    "hohoj",
     "hkdoll",
     "madou",
     "missav",
     "naixxzy",
     "pornhub",
-    "pppPorn",
     "ppp",
+    "pppPorn",
     "xhamster",
     "xsjyy"
   ],
@@ -58,12 +57,8 @@
     "ai",
     "huya"
   ],
-  "added": [
-    "huya"
-  ],
-  "removed": [
-    "农民影视"
-  ],
+  "added": [],
+  "removed": [],
   "skipped": [
     "4kav(排除名单)",
     "madou(排除名单)",

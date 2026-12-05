@@ -1,0 +1,3561 @@
+[
+  {
+    "file": "91_vod_xptv.js",
+    "domains": [
+      "vod.infiniteapi.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 48,
+    "title": "",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "vod.infiniteapi.com",
+        "code": 404,
+        "ms": 179
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "91jav.js",
+    "domains": [
+      "jdkir.triutpw.cc"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 60,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "jdkir.triutpw.cc",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 50
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "4kav.js",
+    "domains": [
+      "4kmp.com"
+    ],
+    "status": "ok",
+    "detail": "列表 48 条",
+    "listCount": 48,
+    "tabs": 3,
+    "firstReqStatus": 200,
+    "totalMs": 502,
+    "title": "4k-av",
+    "style": "native",
+    "firstTitle": "The Great Long March Complete",
+    "reqCount": 1
+  },
+  {
+    "file": "7sefun.js",
+    "domains": [
+      "www.7sefun.top",
+      "dp.no3acg.com",
+      "nplayer.7sefun.top",
+      "www.7sefun.com",
+      "play.7sefun.com",
+      "jx.jsonplayer.com"
+    ],
+    "status": "ok",
+    "detail": "列表 20 条",
+    "listCount": 20,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 741,
+    "title": "七色番",
+    "style": "native",
+    "firstTitle": "你好、我是受心上人所托来做恋爱药的魔女。",
+    "reqCount": 1
+  },
+  {
+    "file": "GYING-line-pan.js",
+    "domains": [
+      "www.gying.org",
+      "s.tutu.pm"
+    ],
+    "status": "error",
+    "detail": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 350,
+    "title": "观影网",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.gying.org",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 192
+      },
+      {
+        "d": "s.tutu.pm",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 56
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "555ys.js",
+    "domains": [
+      "www.wuwugo.life",
+      "555dy.analyt.eu.org"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": 403,
+    "totalMs": 815,
+    "title": "555影视",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 8,
+    "probe": [
+      {
+        "d": "www.wuwugo.life",
+        "code": 403,
+        "ms": 62
+      },
+      {
+        "d": "555dy.analyt.eu.org",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 304
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "EXPORNTOONS.js",
+    "domains": [
+      "exporntoons.net"
+    ],
+    "status": "ok",
+    "detail": "列表 24 条",
+    "listCount": 24,
+    "tabs": 1,
+    "firstReqStatus": 200,
+    "totalMs": 892,
+    "title": "exporntoons",
+    "style": "native",
+    "firstTitle": "Came all over mother-in-law's full ass [private, homemade, anal, mature, ass, asshole, porn, in the ass, in the butt, milf]",
+    "reqCount": 1
+  },
+  {
+    "file": "GYING.js",
+    "domains": [
+      "www.gyg.la",
+      "s.tutu.pm"
+    ],
+    "status": "error",
+    "detail": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 217,
+    "title": "观影网",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.gyg.la",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 209
+      },
+      {
+        "d": "s.tutu.pm",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 161
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "SpankBang.js",
+    "domains": [
+      "jp.spankbang.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 1,
+    "firstReqStatus": 403,
+    "totalMs": 110,
+    "title": "spankbang",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "jp.spankbang.com",
+        "code": 403,
+        "ms": 39
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "KoreaPornMovie.js",
+    "domains": [
+      "koreanpornmovie.com"
+    ],
+    "status": "ok",
+    "detail": "列表 75 条",
+    "listCount": 75,
+    "tabs": 2,
+    "firstReqStatus": 200,
+    "totalMs": 403,
+    "title": "KoreaPornMovie",
+    "style": "native",
+    "firstTitle": "Juicy Woman Wet Hole, Sweet Moans (2026).mp4",
+    "reqCount": 1
+  },
+  {
+    "file": "GYING_2025_2.js",
+    "domains": [
+      "www.gying.org",
+      "s.tutu.pm"
+    ],
+    "status": "error",
+    "detail": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 213,
+    "title": "观影网",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.gying.org",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 192
+      },
+      {
+        "d": "s.tutu.pm",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 133
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "GimyTV.js",
+    "domains": [
+      "player.heimuer.tv",
+      "gimy.tv"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 403,
+    "totalMs": 187,
+    "title": "gimy剧迷",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 4,
+    "probe": [
+      {
+        "d": "player.heimuer.tv",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 215
+      },
+      {
+        "d": "gimy.tv",
+        "code": 403,
+        "ms": 55
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "ai.js",
+    "domains": [
+      "bgm.girigirilove.com"
+    ],
+    "status": "ok",
+    "detail": "列表 48 条",
+    "listCount": 48,
+    "tabs": 3,
+    "firstReqStatus": 200,
+    "totalMs": 299,
+    "title": "ギリギリ动漫",
+    "style": "native",
+    "firstTitle": "我家的弟弟们真是让您费心了",
+    "reqCount": 1
+  },
+  {
+    "file": "age.js",
+    "domains": [
+      "www.agedm.io",
+      "api.agedm.io"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 1,
+    "firstReqStatus": 403,
+    "totalMs": 366,
+    "title": "AGE",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.agedm.io",
+        "code": 403,
+        "ms": 458
+      },
+      {
+        "d": "api.agedm.io",
+        "code": 403,
+        "ms": 27
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "alist_tvbox.js",
+    "domains": [],
+    "status": "ok",
+    "detail": "列表 2 条",
+    "listCount": 2,
+    "tabs": 1,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "小雅tvbox",
+    "style": "native",
+    "firstTitle": "請在自定義配置中填入url",
+    "reqCount": 0
+  },
+  {
+    "file": "alist_xiaoya.js",
+    "domains": [
+      "movie.top"
+    ],
+    "status": "ok",
+    "detail": "列表 2 条",
+    "listCount": 2,
+    "tabs": 1,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "小雅原版",
+    "style": "native",
+    "firstTitle": "請在自定義配置中填入小雅配置",
+    "reqCount": 0
+  },
+  {
+    "file": "aiyjw.js",
+    "domains": [
+      "player.heimuer.tv",
+      "www.2yjw.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 403,
+    "totalMs": 418,
+    "title": "爱影剧网",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 3,
+    "probe": [
+      {
+        "d": "player.heimuer.tv",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 239
+      },
+      {
+        "d": "www.2yjw.com",
+        "code": 403,
+        "ms": 134
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "VodMax.js",
+    "domains": [
+      "ffzy5.tv",
+      "wolongzyw.com",
+      "api.zuidapi.com",
+      "api.apibdzy.com",
+      "bfzyapi.com",
+      "jszyapi.com"
+    ],
+    "status": "no_entry",
+    "detail": "无原生入口,导出: createCryptoJS,loadJSEncrypt,$print,setTimeout,clearTimeout,setInterval,clearInterval,Buffer,URL,URLSearchParams,TextDecoder,TextEncoder",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "style": "obfuscated",
+    "exports": [
+      "createCryptoJS",
+      "loadJSEncrypt",
+      "$print",
+      "setTimeout",
+      "clearTimeout",
+      "setInterval",
+      "clearInterval",
+      "Buffer",
+      "URL",
+      "URLSearchParams",
+      "TextDecoder",
+      "TextEncoder"
+    ],
+    "probe": [
+      {
+        "d": "ffzy5.tv",
+        "code": 200,
+        "ms": 716
+      },
+      {
+        "d": "wolongzyw.com",
+        "code": 200,
+        "ms": 962
+      },
+      {
+        "d": "api.zuidapi.com",
+        "code": 200,
+        "ms": 81
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "aomi.js",
+    "domains": [
+      "vip.omii.top"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 0,
+    "totalMs": 35,
+    "title": "奥秘",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "vip.omii.top",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 30
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "SupJav.js",
+    "domains": [
+      "supjav.com",
+      "lk1.supremejav.com",
+      "fc2stream.tv"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 403,
+    "totalMs": 757,
+    "title": "SupJav",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 6,
+    "probe": [
+      {
+        "d": "supjav.com",
+        "code": 403,
+        "ms": 90
+      },
+      {
+        "d": "lk1.supremejav.com",
+        "code": 403,
+        "ms": 270
+      },
+      {
+        "d": "fc2stream.tv",
+        "code": 200,
+        "ms": 916
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "aowu_get_play_url.js",
+    "domains": [
+      "www.aowu.tv"
+    ],
+    "status": "error",
+    "detail": "require is not defined",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "www.aowu.tv",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 556
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "aowu.js",
+    "domains": [
+      "www.aowu.tv"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 613,
+    "title": "aowu",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.aowu.tv",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 554
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "avdb.js",
+    "domains": [
+      "avdbapi.com"
+    ],
+    "status": "ok",
+    "detail": "列表 100 条",
+    "listCount": 100,
+    "tabs": 7,
+    "firstReqStatus": 200,
+    "totalMs": 466,
+    "title": "avdb",
+    "style": "native",
+    "firstTitle": "SPRD-120 Yumi Taniguchi, Mother-in-law",
+    "reqCount": 2
+  },
+  {
+    "file": "avtoday.js",
+    "domains": [
+      "avtoday.io"
+    ],
+    "status": "ok",
+    "detail": "列表 2 条(来自第2个tab)",
+    "listCount": 2,
+    "tabs": 16,
+    "firstReqStatus": 200,
+    "totalMs": 1740,
+    "title": "avtoday",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 3
+  },
+  {
+    "file": "anfuns.js",
+    "domains": [
+      "www.anfuns.org"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 401,
+    "totalMs": 3916,
+    "title": "anfuns",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 5,
+    "probe": [
+      {
+        "d": "www.anfuns.org",
+        "code": 200,
+        "ms": 445
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "baipiao.js",
+    "domains": [
+      "smdyo.top"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 20,
+    "title": "白嫖",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "smdyo.top",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 20
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "beeg.js",
+    "domains": [
+      "store.externulls.com",
+      "beeg.com",
+      "video.beeg.com",
+      "thumbs.externulls.com",
+      "img.externulls.com"
+    ],
+    "status": "ok",
+    "detail": "列表 48 条",
+    "listCount": 48,
+    "tabs": 162,
+    "firstReqStatus": 200,
+    "totalMs": 98,
+    "title": "Beeg",
+    "style": "native",
+    "firstTitle": "Lovely Girl has Her Pussy Stuffed by the Cock",
+    "reqCount": 1
+  },
+  {
+    "file": "bililive.js",
+    "domains": [
+      "live.bilibili.com",
+      "api.live.bilibili.com",
+      "api.bilibili.com"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'list')",
+    "listCount": 0,
+    "tabs": 11,
+    "firstReqStatus": 200,
+    "totalMs": 424,
+    "title": "bililive",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "live.bilibili.com",
+        "code": 200,
+        "ms": 326
+      },
+      {
+        "d": "api.live.bilibili.com",
+        "code": 404,
+        "ms": 350
+      },
+      {
+        "d": "api.bilibili.com",
+        "code": 200,
+        "ms": 1432
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "apple.js",
+    "domains": [
+      "item.xpgcom.com",
+      "c.xpgtv.net"
+    ],
+    "status": "ok",
+    "detail": "列表 20 条",
+    "listCount": 20,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 7005,
+    "title": "小蘋果",
+    "style": "native",
+    "firstTitle": "蚊子杯：最后一役",
+    "reqCount": 1
+  },
+  {
+    "file": "bttwo.js",
+    "domains": [
+      "bttwo.vip",
+      "www.bttwo.me",
+      "shattereddisk.github.io"
+    ],
+    "status": "error",
+    "detail": "ERR_INVALID_URL",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 200,
+    "totalMs": 816,
+    "title": "兩個BT",
+    "style": "native",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "bttwo.vip",
+        "code": 200,
+        "ms": 723
+      },
+      {
+        "d": "www.bttwo.me",
+        "code": 200,
+        "ms": 407
+      },
+      {
+        "d": "shattereddisk.github.io",
+        "code": 404,
+        "ms": 131
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "cupfox.js",
+    "domains": [
+      "www.cupfox.ai"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 1,
+    "firstReqStatus": 200,
+    "totalMs": 692,
+    "title": "茶杯狐",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "www.cupfox.ai",
+        "code": 404,
+        "ms": 158
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "catflix.js",
+    "domains": [
+      "catflix.su",
+      "turbovid.eu"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'html')",
+    "listCount": 0,
+    "tabs": 2,
+    "firstReqStatus": 200,
+    "totalMs": 1033,
+    "title": "catflix",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "catflix.su",
+        "code": 200,
+        "ms": 137
+      },
+      {
+        "d": "turbovid.eu",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 473
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "czzy.js",
+    "domains": [
+      "www.czzymovie.com",
+      "czzy.xn--m7r412advb92j21st65a.tk"
+    ],
+    "status": "error",
+    "detail": "cheerio.load() expects a string",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 403,
+    "totalMs": 596,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.czzymovie.com",
+        "code": 403,
+        "ms": 45
+      },
+      {
+        "d": "czzy.xn--m7r412advb92j21st65a.tk",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 159
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "dmxq.js",
+    "domains": [
+      "dmxq24.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 403,
+    "totalMs": 222,
+    "title": "大米星球|昊",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 4,
+    "probe": [
+      {
+        "d": "dmxq24.com",
+        "code": 403,
+        "ms": 41
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "douyu.js",
+    "domains": [
+      "www.douyu.com",
+      "m.douyu.com"
+    ],
+    "status": "ok",
+    "detail": "列表 8 条",
+    "listCount": 8,
+    "tabs": 9,
+    "firstReqStatus": 200,
+    "totalMs": 1520,
+    "title": "douyu",
+    "style": "native",
+    "firstTitle": "新治愈篇美食家 点餐美食",
+    "reqCount": 1
+  },
+  {
+    "file": "duanjutt.js",
+    "domains": [
+      "duanjutt.tv"
+    ],
+    "status": "error",
+    "detail": "ERR_INVALID_URL",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 200,
+    "totalMs": 427,
+    "title": "短劇天堂",
+    "style": "native",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "duanjutt.tv",
+        "code": 200,
+        "ms": 175
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "duboku.js",
+    "domains": [
+      "www.dbku.tv"
+    ],
+    "status": "ok",
+    "detail": "列表 48 条",
+    "listCount": 48,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 252,
+    "title": "独播库",
+    "style": "native",
+    "firstTitle": "去你的岛",
+    "reqCount": 1
+  },
+  {
+    "file": "ddys.js",
+    "domains": [
+      "ddys.pro",
+      "drive.uc.cn",
+      "pan.quark.cn",
+      "v.ddys.pro",
+      "ddys.mov"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 13,
+    "firstReqStatus": 0,
+    "totalMs": 205,
+    "title": "低端影视",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "ddys.pro",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 87
+      },
+      {
+        "d": "drive.uc.cn",
+        "code": 200,
+        "ms": 1598
+      },
+      {
+        "d": "pan.quark.cn",
+        "code": 200,
+        "ms": 1703
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "bdys.js",
+    "domains": [
+      "v.xl01.eu.cc"
+    ],
+    "status": "timeout",
+    "detail": "TIMEOUT",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 12001,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "v.xl01.eu.cc",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "anime1.js",
+    "domains": [
+      "anime1.me",
+      "v.anime1.me"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 1,
+    "firstReqStatus": 0,
+    "totalMs": 12002,
+    "title": "anime1",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "anime1.me",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      },
+      {
+        "d": "v.anime1.me",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10002
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "fqdj.js",
+    "domains": [
+      "fanqienovel.com",
+      "reading.snssdk.com",
+      "fq.skybook.qzz.io"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 10,
+    "firstReqStatus": 200,
+    "totalMs": 4085,
+    "title": "红果短剧",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 10,
+    "probe": [
+      {
+        "d": "fanqienovel.com",
+        "code": 200,
+        "ms": 1193
+      },
+      {
+        "d": "reading.snssdk.com",
+        "code": 404,
+        "ms": 342
+      },
+      {
+        "d": "fq.skybook.qzz.io",
+        "code": 403,
+        "ms": 541
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "guanying.js",
+    "domains": [
+      "www.gying.org",
+      "s.tutu.pm",
+      "www.gyg.la"
+    ],
+    "status": "error",
+    "detail": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 193,
+    "title": "观影网",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.gying.org",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 136
+      },
+      {
+        "d": "s.tutu.pm",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 46
+      },
+      {
+        "d": "www.gyg.la",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 211
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "dytt.js",
+    "domains": [
+      "cgi.dytt8vip.com"
+    ],
+    "status": "error",
+    "detail": "EAI_AGAIN",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 10016,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "cgi.dytt8vip.com",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "hanime.js",
+    "domains": [
+      "hanime1.me"
+    ],
+    "status": "error",
+    "detail": "ERR_INVALID_URL",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 403,
+    "totalMs": 72,
+    "title": "hanime",
+    "style": "native",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "hanime1.me",
+        "code": 403,
+        "ms": 547
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "gzys.js",
+    "domains": [
+      "api.rmedphk.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": 200,
+    "totalMs": 332,
+    "title": "瓜子",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "api.rmedphk.com",
+        "code": 200,
+        "ms": 865
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "hgtv.js",
+    "domains": [
+      "player.heimuer.tv",
+      "www.haigui.tv",
+      "svip.qlplayer.cyou"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 403,
+    "totalMs": 334,
+    "title": "海龟TV",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 6,
+    "probe": [
+      {
+        "d": "player.heimuer.tv",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 118
+      },
+      {
+        "d": "www.haigui.tv",
+        "code": 403,
+        "ms": 39
+      },
+      {
+        "d": "svip.qlplayer.cyou",
+        "code": 200,
+        "ms": 60
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "hgtv_1.js",
+    "domains": [
+      "www.haigui.tv"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 403,
+    "totalMs": 311,
+    "title": "海龟TV",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 6,
+    "probe": [
+      {
+        "d": "www.haigui.tv",
+        "code": 403,
+        "ms": 54
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "hjkk.js",
+    "domains": [
+      "www.hanjukankan.com"
+    ],
+    "status": "error",
+    "detail": "ECONNREFUSED",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 175,
+    "title": "韓劇看看",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.hanjukankan.com",
+        "code": 0,
+        "err": "ECONNREFUSED",
+        "ms": 193
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "hdys.js",
+    "domains": [
+      "hd.huaduys.org"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of null (reading '1')",
+    "listCount": 0,
+    "tabs": 7,
+    "firstReqStatus": 200,
+    "totalMs": 1687,
+    "title": "花都",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "hd.huaduys.org",
+        "code": 200,
+        "ms": 165
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "hdmoli.js",
+    "domains": [
+      "hdmoli.pro",
+      "v.damoli.pro"
+    ],
+    "status": "ok",
+    "detail": "列表 40 条",
+    "listCount": 40,
+    "tabs": 3,
+    "firstReqStatus": 200,
+    "totalMs": 1996,
+    "title": "hdmoli",
+    "style": "native",
+    "firstTitle": "药屋少女的呢喃 第三季",
+    "reqCount": 1
+  },
+  {
+    "file": "huangguo.js",
+    "domains": [
+      "huangguo.498246.xyz"
+    ],
+    "status": "ok",
+    "detail": "列表 42 条",
+    "listCount": 42,
+    "tabs": 6,
+    "firstReqStatus": 200,
+    "totalMs": 182,
+    "title": "黄果短剧",
+    "style": "native",
+    "firstTitle": "蜜色传染",
+    "reqCount": 1
+  },
+  {
+    "file": "hkdoll.js",
+    "domains": [
+      "hongkongdollvideo.com"
+    ],
+    "status": "ok",
+    "detail": "列表 36 条",
+    "listCount": 36,
+    "tabs": 38,
+    "firstReqStatus": 200,
+    "totalMs": 816,
+    "title": "hkdoll",
+    "style": "native",
+    "firstTitle": "极品人妻少妇.老公出差她出轨.在外开好酒店让我过去",
+    "reqCount": 2
+  },
+  {
+    "file": "fmovies.js",
+    "domains": [
+      "fmovies.llc"
+    ],
+    "status": "timeout",
+    "detail": "TIMEOUT",
+    "listCount": 0,
+    "tabs": 2,
+    "firstReqStatus": 0,
+    "totalMs": 12003,
+    "title": "fmovies",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "fmovies.llc",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "hohoj.js",
+    "domains": [
+      "hohoj.tv"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 200,
+    "totalMs": 734,
+    "title": "HOHOJ",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 5,
+    "probe": [
+      {
+        "d": "hohoj.tv",
+        "code": 200,
+        "ms": 43
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "iyftv.js",
+    "domains": [
+      "m10.iyf.tv",
+      "rankv21.iyf.tv",
+      "www.iyf.tv"
+    ],
+    "status": "error",
+    "detail": "Unexpected end of JSON input",
+    "listCount": 0,
+    "tabs": 7,
+    "firstReqStatus": 403,
+    "totalMs": 343,
+    "title": "愛壹帆",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "m10.iyf.tv",
+        "code": 403,
+        "ms": 74
+      },
+      {
+        "d": "rankv21.iyf.tv",
+        "code": 403,
+        "ms": 221
+      },
+      {
+        "d": "www.iyf.tv",
+        "code": 403,
+        "ms": 44
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "jable.js",
+    "domains": [
+      "jable.tv"
+    ],
+    "status": "error",
+    "detail": "ERR_INVALID_URL",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 403,
+    "totalMs": 74,
+    "title": "jable",
+    "style": "native",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "jable.tv",
+        "code": 403,
+        "ms": 42
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "javdb_vod_xptv.js",
+    "domains": [
+      "vod.infiniteapi.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 0,
+    "title": "",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "vod.infiniteapi.com",
+        "code": 404,
+        "ms": 101
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "huya.js",
+    "domains": [],
+    "status": "ok",
+    "detail": "列表 120 条",
+    "listCount": 120,
+    "tabs": 325,
+    "firstReqStatus": 200,
+    "totalMs": 3234,
+    "title": "huya",
+    "style": "native",
+    "firstTitle": "大逃杀！桂神除三害",
+    "reqCount": 5
+  },
+  {
+    "file": "javmove.js",
+    "domains": [
+      "javmove.com",
+      "javquick.com"
+    ],
+    "status": "error",
+    "detail": "\"[object Object]\" is not valid JSON",
+    "listCount": 0,
+    "tabs": 2,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "JavMove",
+    "style": "native",
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "javmove.com",
+        "code": 200,
+        "ms": 1449
+      },
+      {
+        "d": "javquick.com",
+        "code": 200,
+        "ms": 1039
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "javxx.js",
+    "domains": [
+      "javxx.com",
+      "surrit.store"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 403,
+    "totalMs": 399,
+    "title": "javxx",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 5,
+    "probe": [
+      {
+        "d": "javxx.com",
+        "code": 403,
+        "ms": 92
+      },
+      {
+        "d": "surrit.store",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 23
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "jdys.js",
+    "domains": [
+      "www.jdys.art"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 200,
+    "totalMs": 790,
+    "title": "絕對影視",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "www.jdys.art",
+        "code": 200,
+        "ms": 86
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "jianpian.js",
+    "domains": [
+      "ev5356.970xw.com",
+      "api.ztcgi.com"
+    ],
+    "status": "error",
+    "detail": "\"[object Object]\" is not valid JSON",
+    "listCount": 0,
+    "tabs": 7,
+    "firstReqStatus": 200,
+    "totalMs": 1284,
+    "title": "jianpian",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "ev5356.970xw.com",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 1117
+      },
+      {
+        "d": "api.ztcgi.com",
+        "code": 200,
+        "ms": 49
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "jpyy.js",
+    "domains": [
+      "raw.githubusercontent.com",
+      "www.jiabaide.cn"
+    ],
+    "status": "error",
+    "detail": "\"[object Object]\" is not valid JSON",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "金牌影视",
+    "style": "native",
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "raw.githubusercontent.com",
+        "code": 200,
+        "ms": 335
+      },
+      {
+        "d": "www.jiabaide.cn",
+        "code": 403,
+        "ms": 1952
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "jtapp.js",
+    "domains": [
+      "5jsd6q7.jnfkdtm.xyz"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 40,
+    "title": "加藤視頻",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "5jsd6q7.jnfkdtm.xyz",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 22
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "huban_old.js",
+    "domains": [],
+    "status": "timeout",
+    "detail": "UND_ERR_CONNECT_TIMEOUT",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 0,
+    "totalMs": 10171,
+    "title": "虎斑",
+    "style": "native",
+    "reqCount": 1
+  },
+  {
+    "file": "huban.js",
+    "domains": [],
+    "status": "timeout",
+    "detail": "UND_ERR_CONNECT_TIMEOUT",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 0,
+    "totalMs": 10422,
+    "title": "虎斑",
+    "style": "native",
+    "reqCount": 1
+  },
+  {
+    "file": "jcy.js",
+    "domains": [],
+    "status": "timeout",
+    "detail": "UND_ERR_CONNECT_TIMEOUT",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 0,
+    "totalMs": 10025,
+    "title": "囧次元",
+    "style": "native",
+    "reqCount": 1
+  },
+  {
+    "file": "kanav.js",
+    "domains": [
+      "kanav.info",
+      "kanav.ad"
+    ],
+    "status": "error",
+    "detail": "\"[object Object]\" is not valid JSON",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "KanAV",
+    "style": "native",
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "kanav.info",
+        "code": 403,
+        "ms": 78
+      },
+      {
+        "d": "kanav.ad",
+        "code": 403,
+        "ms": 129
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "kbjfan.js",
+    "domains": [
+      "www.kbjfan.com"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 2,
+    "firstReqStatus": 0,
+    "totalMs": 52,
+    "title": "kbjfan",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.kbjfan.com",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 59
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "kuaikaw.js",
+    "domains": [
+      "www.kuaikaw.cn"
+    ],
+    "status": "ok",
+    "detail": "列表 10 条",
+    "listCount": 10,
+    "tabs": 126,
+    "firstReqStatus": 200,
+    "totalMs": 1978,
+    "title": "河马剧场",
+    "style": "native",
+    "firstTitle": "长夜有微光",
+    "reqCount": 2
+  },
+  {
+    "file": "labipan.js",
+    "domains": [
+      "www.labi88.sbs"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 403,
+    "totalMs": 490,
+    "title": "蜡笔盘",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 4,
+    "probe": [
+      {
+        "d": "www.labi88.sbs",
+        "code": 403,
+        "ms": 93
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "laodifang.js",
+    "domains": [],
+    "status": "error",
+    "detail": "ERR_INVALID_URL",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 10106,
+    "title": "老地方",
+    "style": "native",
+    "reqCount": 2
+  },
+  {
+    "file": "leijing.js",
+    "domains": [
+      "www.leijing1.com",
+      "cloud.189.cn"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'Set-Cookie')",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 200,
+    "totalMs": 705,
+    "title": "雷鲸",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.leijing1.com",
+        "code": 200,
+        "ms": 270
+      },
+      {
+        "d": "cloud.189.cn",
+        "code": 200,
+        "ms": 2284
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "jujiTV-line-pan.js",
+    "domains": [
+      "www.tvjuji.cc",
+      "www.jujizy.com"
+    ],
+    "status": "error",
+    "detail": "UND_ERR_SOCKET",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": 0,
+    "totalMs": 1053,
+    "title": "剧集TV|昊",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.tvjuji.cc",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      },
+      {
+        "d": "www.jujizy.com",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "liuqu.js",
+    "domains": [
+      "wp.0v.fit"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 0,
+    "totalMs": 144,
+    "title": "六趣",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "wp.0v.fit",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 360
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "jujiTV-online.js",
+    "domains": [
+      "www.tvjuji.cc"
+    ],
+    "status": "timeout",
+    "detail": "UND_ERR_CONNECT_TIMEOUT",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": 0,
+    "totalMs": 10994,
+    "title": "剧集TV-online|昊",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.tvjuji.cc",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "madou.js",
+    "domains": [
+      "madou.club"
+    ],
+    "status": "ok",
+    "detail": "列表 20 条",
+    "listCount": 20,
+    "tabs": 34,
+    "firstReqStatus": 200,
+    "totalMs": 195,
+    "title": "麻豆社",
+    "style": "native",
+    "firstTitle": "MD0362 踢爆 淫僧释永信禅房偷拍实录 少林肉棒替女信徒消灾解厄",
+    "reqCount": 2
+  },
+  {
+    "file": "libvio.js",
+    "domains": [
+      "www.libvios.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 200,
+    "totalMs": 1523,
+    "title": "LIBVIO",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 6,
+    "probe": [
+      {
+        "d": "www.libvios.com",
+        "code": 200,
+        "ms": 195
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "meijumi.js",
+    "domains": [
+      "www.meijumi.net"
+    ],
+    "status": "ok",
+    "detail": "列表 15 条",
+    "listCount": 15,
+    "tabs": 11,
+    "firstReqStatus": 200,
+    "totalMs": 1576,
+    "title": "美剧迷|昊",
+    "style": "native",
+    "firstTitle": "《午夜规则第一季》The Rules 网盘/迅雷下载",
+    "reqCount": 1
+  },
+  {
+    "file": "lmm85.js",
+    "domains": [
+      "www.lmm85.com",
+      "yun.92cj.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 10,
+    "firstReqStatus": 404,
+    "totalMs": 976,
+    "title": "路漫漫動漫",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 10,
+    "probe": [
+      {
+        "d": "www.lmm85.com",
+        "code": 200,
+        "ms": 19
+      },
+      {
+        "d": "yun.92cj.com",
+        "code": 0,
+        "err": "UND_ERR_SOCKET",
+        "ms": 1235
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "missav.js",
+    "domains": [
+      "missav.ai",
+      "surrit.com"
+    ],
+    "status": "ok",
+    "detail": "列表 12 条",
+    "listCount": 12,
+    "tabs": 31,
+    "firstReqStatus": 200,
+    "totalMs": 140,
+    "title": "missav",
+    "style": "native",
+    "firstTitle": "HMN-916 【完全主观】当她发现我是处男的那一刻，我的经纪人就开始对我献殷勤，用傲娇的语气说些荞话，我立刻把她变成了我梦寐以求的、方便的、即刻就能满足我性欲的性宠物！ 13次无保护性行为，满足了...",
+    "reqCount": 1
+  },
+  {
+    "file": "mihdr.js",
+    "domains": [
+      "mihdr.top"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 0,
+    "totalMs": 93,
+    "title": "小米",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "mihdr.top",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 121
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "mucpan.js",
+    "domains": [
+      "www.mucpan.cc"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 42,
+    "title": "小米UC资源站|昊",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.mucpan.cc",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 27
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "mitaotun.js",
+    "domains": [
+      "mitaotunbbx.xyz"
+    ],
+    "status": "error",
+    "detail": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+    "listCount": 0,
+    "tabs": 13,
+    "firstReqStatus": 0,
+    "totalMs": 222,
+    "title": "蜜桃臀",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "mitaotunbbx.xyz",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 220
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "naixxzy.js",
+    "domains": [
+      "naixxzy.com"
+    ],
+    "status": "ok",
+    "detail": "列表 50 条",
+    "listCount": 50,
+    "tabs": 21,
+    "firstReqStatus": 200,
+    "totalMs": 404,
+    "title": "naixxzy",
+    "style": "native",
+    "firstTitle": "偷拍天下美逼偷拍如厕连体裤美少女上厕所奶子都露出来",
+    "reqCount": 2
+  },
+  {
+    "file": "nanfdj.js",
+    "domains": [
+      "www.nanf.cc"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 212,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.nanf.cc",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 73
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "nmlive.js",
+    "domains": [],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 285,
+    "title": "lemonlive",
+    "style": "native",
+    "reqCount": 1
+  },
+  {
+    "file": "novipnoad.js",
+    "domains": [
+      "player.novipnoad.net",
+      "www.novipnoad.net",
+      "github.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 10,
+    "firstReqStatus": 403,
+    "totalMs": 714,
+    "title": "NO視頻",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 10,
+    "probe": [
+      {
+        "d": "player.novipnoad.net",
+        "code": 403,
+        "ms": 539
+      },
+      {
+        "d": "www.novipnoad.net",
+        "code": 403,
+        "ms": 15
+      },
+      {
+        "d": "github.com",
+        "code": 200,
+        "ms": 303
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "muou.js",
+    "domains": [
+      "123.666291.xyz",
+      "115.com"
+    ],
+    "status": "error",
+    "detail": "UND_ERR_SOCKET",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 0,
+    "totalMs": 1055,
+    "title": "木偶",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "123.666291.xyz",
+        "code": 0,
+        "err": "UND_ERR_SOCKET",
+        "ms": 863
+      },
+      {
+        "d": "115.com",
+        "code": 200,
+        "ms": 980
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "one.js",
+    "domains": [
+      "vod.infiniteapi.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "vod.infiniteapi.com",
+        "code": 404,
+        "ms": 75
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "ouge.js",
+    "domains": [
+      "woog.nxog.eu.org"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 134,
+    "title": "欧歌",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "woog.nxog.eu.org",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 133
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "ole.js",
+    "domains": [
+      "api.olelive.com",
+      "static.olelive.com"
+    ],
+    "status": "error",
+    "detail": "\"[object Object]\" is not valid JSON",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 200,
+    "totalMs": 345,
+    "title": "歐樂影視",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "api.olelive.com",
+        "code": 404,
+        "ms": 62
+      },
+      {
+        "d": "static.olelive.com",
+        "code": 403,
+        "ms": 321
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "ph_vod_gay.js",
+    "domains": [
+      "vod.infiniteapi.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 1,
+    "title": "",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "vod.infiniteapi.com",
+        "code": 404,
+        "ms": 42
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "ph_vod_xptv.js",
+    "domains": [
+      "vod.infiniteapi.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 1,
+    "title": "",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "vod.infiniteapi.com",
+        "code": 404,
+        "ms": 31
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "pandatv.js",
+    "domains": [
+      "m.pandalive.co.kr"
+    ],
+    "status": "ok",
+    "detail": "列表 10 条",
+    "listCount": 10,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 948,
+    "title": "pandatv",
+    "style": "native",
+    "firstTitle": "미키™ ❤빈시그 채워주세요.헿(공지)&BJ홍보❤",
+    "reqCount": 1
+  },
+  {
+    "file": "pornhub.js",
+    "domains": [
+      "cn.pornhub.com"
+    ],
+    "status": "ok",
+    "detail": "列表 35 条",
+    "listCount": 35,
+    "tabs": 5,
+    "firstReqStatus": 200,
+    "totalMs": 1862,
+    "title": "pornhub",
+    "style": "native",
+    "firstTitle": "FAMILYXXX - Slutty Stepsis Can't Stop Flashing Her New Big Tits and Realizes She Gave Him a Hard On She Has Handle",
+    "reqCount": 1
+  },
+  {
+    "file": "ppnix.js",
+    "domains": [
+      "www.ppnix.com"
+    ],
+    "status": "ok",
+    "detail": "列表 24 条",
+    "listCount": 24,
+    "tabs": 2,
+    "firstReqStatus": 200,
+    "totalMs": 276,
+    "title": "PPnix",
+    "style": "native",
+    "firstTitle": "画廊主",
+    "reqCount": 1
+  },
+  {
+    "file": "ppp.js",
+    "domains": [
+      "ppp.porn"
+    ],
+    "status": "ok",
+    "detail": "列表 24 条",
+    "listCount": 24,
+    "tabs": 33,
+    "firstReqStatus": 200,
+    "totalMs": 692,
+    "title": "pppPorn",
+    "style": "native",
+    "firstTitle": "XJX771 欲求美少婦自慰不爽 下單外帶肉棒來插逼",
+    "reqCount": 2
+  },
+  {
+    "file": "pppPorn.js",
+    "domains": [
+      "ppp.porn"
+    ],
+    "status": "ok",
+    "detail": "列表 24 条",
+    "listCount": 24,
+    "tabs": 33,
+    "firstReqStatus": 200,
+    "totalMs": 455,
+    "title": "pppPorn",
+    "style": "native",
+    "firstTitle": "XJX771 欲求美少婦自慰不爽 下單外帶肉棒來插逼",
+    "reqCount": 2
+  },
+  {
+    "file": "jujiTV_pan.js",
+    "domains": [
+      "www.tvjuji.cc",
+      "www.jujizy.com"
+    ],
+    "status": "timeout",
+    "detail": "UND_ERR_CONNECT_TIMEOUT",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": 0,
+    "totalMs": 10991,
+    "title": "剧集TV|昊",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.tvjuji.cc",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      },
+      {
+        "d": "www.jujizy.com",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10001
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "ppxys.js",
+    "domains": [
+      "ppxys.vip",
+      "java.shijie.chat"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 503,
+    "totalMs": 208,
+    "title": "皮皮蝦",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 3,
+    "probe": [
+      {
+        "d": "ppxys.vip",
+        "code": 0,
+        "err": "ECONNRESET",
+        "ms": 31
+      },
+      {
+        "d": "java.shijie.chat",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 364
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "qjw.js",
+    "domains": [
+      "player.heimuer.tv",
+      "www.yijia5.com"
+    ],
+    "status": "error",
+    "detail": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 0,
+    "totalMs": 290,
+    "title": "全集网",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "player.heimuer.tv",
+        "code": 0,
+        "err": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+        "ms": 246
+      },
+      {
+        "d": "www.yijia5.com",
+        "code": 0,
+        "err": "ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE",
+        "ms": 22
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "madoucun.js",
+    "domains": [
+      "madoucun.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 58,
+    "firstReqStatus": 200,
+    "totalMs": 10906,
+    "title": "麻豆村",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 58,
+    "probe": [
+      {
+        "d": "madoucun.com",
+        "code": 200,
+        "ms": 158
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "rousp.js",
+    "domains": [
+      "rou.video"
+    ],
+    "status": "error",
+    "detail": "ERR_INVALID_URL",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 200,
+    "totalMs": 512,
+    "title": "肉视频",
+    "style": "native",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "rou.video",
+        "code": 200,
+        "ms": 264
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "rou.js",
+    "domains": [
+      "rou.video"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 200,
+    "totalMs": 2111,
+    "title": "肉视频",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 5,
+    "probe": [
+      {
+        "d": "rou.video",
+        "code": 200,
+        "ms": 227
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "saohuo.js",
+    "domains": [
+      "shdy2.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 522,
+    "totalMs": 475,
+    "title": "燒火電影",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 3,
+    "probe": [
+      {
+        "d": "shdy2.com",
+        "code": 522,
+        "ms": 72
+      }
+    ],
+    "verdict": "domain_dead"
+  },
+  {
+    "file": "rrmj.js",
+    "domains": [
+      "api.rrmj.plus",
+      "t.me",
+      "rrsp.com.cn"
+    ],
+    "status": "ok",
+    "detail": "列表 30 条",
+    "listCount": 30,
+    "tabs": 10,
+    "firstReqStatus": 200,
+    "totalMs": 1500,
+    "title": "人人",
+    "style": "native",
+    "firstTitle": "塞壬之浴",
+    "reqCount": 1
+  },
+  {
+    "file": "seedhub.js",
+    "domains": [
+      "www.seedhub.cc"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 403,
+    "totalMs": 226,
+    "title": "SeedHub",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 4,
+    "probe": [
+      {
+        "d": "www.seedhub.cc",
+        "code": 403,
+        "ms": 51
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "qps.js",
+    "domains": [
+      "pan.funletu.com",
+      "v.funletu.com",
+      "www-qssily-com.oss-cn-shenzhen.aliyuncs.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 1,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "趣盘搜",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "pan.funletu.com",
+        "code": 200,
+        "ms": 1626
+      },
+      {
+        "d": "v.funletu.com",
+        "code": 0,
+        "err": "DEPTH_ZERO_SELF_SIGNED_CERT",
+        "ms": 649
+      },
+      {
+        "d": "www-qssily-com.oss-cn-shenzhen.aliyuncs.com",
+        "code": 403,
+        "ms": 1045
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "sgsd.js",
+    "domains": [
+      "www.sgsd.xyz"
+    ],
+    "status": "error",
+    "detail": "DEPTH_ZERO_SELF_SIGNED_CERT",
+    "listCount": 0,
+    "tabs": 7,
+    "firstReqStatus": 0,
+    "totalMs": 309,
+    "title": "追光影视",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.sgsd.xyz",
+        "code": 200,
+        "ms": 513
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "subaibai.js",
+    "domains": [
+      "www.subaibai.com",
+      "shattereddisk.github.io"
+    ],
+    "status": "error",
+    "detail": "ECONNREFUSED",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 1070,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.subaibai.com",
+        "code": 0,
+        "err": "ECONNREFUSED",
+        "ms": 923
+      },
+      {
+        "d": "shattereddisk.github.io",
+        "code": 404,
+        "ms": 36
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "pomo.js",
+    "domains": [
+      "pomo.mom",
+      "pan.quark.cn"
+    ],
+    "status": "error",
+    "detail": "UND_ERR_SOCKET",
+    "listCount": 0,
+    "tabs": 7,
+    "firstReqStatus": 0,
+    "totalMs": 887,
+    "title": "Pomo",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "pomo.mom",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10000
+      },
+      {
+        "d": "pan.quark.cn",
+        "code": 200,
+        "ms": 1165
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "taiav.js",
+    "domains": [
+      "taiav.com",
+      "v15cdn.snmovie.com"
+    ],
+    "status": "error",
+    "detail": "argsify(...).forEach is not a function",
+    "listCount": 0,
+    "tabs": 7,
+    "firstReqStatus": 403,
+    "totalMs": 99,
+    "title": "Taiav",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "taiav.com",
+        "code": 403,
+        "ms": 37
+      },
+      {
+        "d": "v15cdn.snmovie.com",
+        "code": 200,
+        "ms": 443
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "taohuazu.js",
+    "domains": [
+      "7340hsck.cc",
+      "hscangku.com",
+      "920ck.us"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 200,
+    "totalMs": 352,
+    "title": "桃花族",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "7340hsck.cc",
+        "code": 0,
+        "err": "ECONNREFUSED",
+        "ms": 211
+      },
+      {
+        "d": "hscangku.com",
+        "code": 200,
+        "ms": 1483
+      },
+      {
+        "d": "920ck.us",
+        "code": 0,
+        "err": "ECONNREFUSED",
+        "ms": 184
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "taozi.js",
+    "domains": [
+      "www.taozi008.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 403,
+    "totalMs": 330,
+    "title": "桃子视频|昊",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 4,
+    "probe": [
+      {
+        "d": "www.taozi008.com",
+        "code": 403,
+        "ms": 61
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "tgs.js",
+    "domains": [
+      "t.me",
+      "115.com"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'forEach')",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "t.me",
+        "code": 200,
+        "ms": 890
+      },
+      {
+        "d": "115.com",
+        "code": 200,
+        "ms": 980
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "tgs_xp.js",
+    "domains": [
+      "tgs.xptvhelper.link",
+      "115.com"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'forEach')",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "tgs.xptvhelper.link",
+        "code": 403,
+        "ms": 96
+      },
+      {
+        "d": "115.com",
+        "code": 200,
+        "ms": 275
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "tiantian.js",
+    "domains": [
+      "op.ysdqjs.cn"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 267,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "op.ysdqjs.cn",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 88
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "shandian.js",
+    "domains": [],
+    "status": "timeout",
+    "detail": "UND_ERR_CONNECT_TIMEOUT",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 10248,
+    "title": "闪电",
+    "style": "native",
+    "reqCount": 1
+  },
+  {
+    "file": "twivideo.js",
+    "domains": [
+      "twivideo.net"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 403,
+    "totalMs": 283,
+    "title": "twivideo",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 7,
+    "probe": [
+      {
+        "d": "twivideo.net",
+        "code": 403,
+        "ms": 43
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "tianyiso.js",
+    "domains": [
+      "www.tianyiso.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 1,
+    "firstReqStatus": null,
+    "totalMs": 0,
+    "title": "天逸搜",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "www.tianyiso.com",
+        "code": 403,
+        "ms": 611
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "uua.js",
+    "domains": [
+      "www.uaa.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 403,
+    "totalMs": 224,
+    "title": "有爱爱",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 4,
+    "probe": [
+      {
+        "d": "www.uaa.com",
+        "code": 403,
+        "ms": 45
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "star2.js",
+    "domains": [
+      "1.star2.cn"
+    ],
+    "status": "error",
+    "detail": "UND_ERR_SOCKET",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": 0,
+    "totalMs": 1018,
+    "title": "star2",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "1.star2.cn",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 9999
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "wfm.js",
+    "domains": [
+      "www.ncat1.app"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 3,
+    "firstReqStatus": 850,
+    "totalMs": 1921,
+    "title": "网菲猫",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 3,
+    "probe": [
+      {
+        "d": "www.ncat1.app",
+        "code": 850,
+        "ms": 190
+      }
+    ],
+    "verdict": "domain_dead"
+  },
+  {
+    "file": "vidhub.js",
+    "domains": [
+      "vidhub.icu"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 2902,
+    "title": "vidhub|昊",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 4,
+    "probe": [
+      {
+        "d": "vidhub.icu",
+        "code": 200,
+        "ms": 432
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "wwgz.js",
+    "domains": [
+      "vip.wwgz.cn",
+      "api.nmvod.me"
+    ],
+    "status": "ok",
+    "detail": "列表 30 条",
+    "listCount": 30,
+    "tabs": 5,
+    "firstReqStatus": 200,
+    "totalMs": 1179,
+    "title": "农民影视",
+    "style": "native",
+    "firstTitle": "宝莱坞鸡尾酒2",
+    "reqCount": 1
+  },
+  {
+    "file": "xh_vod_xptv.js",
+    "domains": [
+      "vod.infiniteapi.com"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 1,
+    "title": "",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "vod.infiniteapi.com",
+        "code": 404,
+        "ms": 76
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "wogg.js",
+    "domains": [
+      "www.wogg.net"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 7,
+    "firstReqStatus": 403,
+    "totalMs": 2209,
+    "title": "玩偶哥哥",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 7,
+    "probe": [
+      {
+        "d": "www.wogg.net",
+        "code": 403,
+        "ms": 171
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "xiafan.js",
+    "domains": [
+      "xiafan.banye.tech"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 0,
+    "totalMs": 207,
+    "title": "下饭",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "xiafan.banye.tech",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 411
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "xhamster.js",
+    "domains": [
+      "zh.xhamster.com"
+    ],
+    "status": "ok",
+    "detail": "列表 54 条",
+    "listCount": 54,
+    "tabs": 3,
+    "firstReqStatus": 200,
+    "totalMs": 789,
+    "title": "xhamster",
+    "style": "native",
+    "firstTitle": "Tattooed Blonde Sucks Cock Under the Bar Table in Public",
+    "reqCount": 1
+  },
+  {
+    "file": "xiaohys.js",
+    "domains": [
+      "www.xiaohys.com"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'forEach')",
+    "listCount": 0,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 561,
+    "title": "小紅",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.xiaohys.com",
+        "code": 200,
+        "ms": 193
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "xpanpan.js",
+    "domains": [
+      "xpanpan.site"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 16,
+    "title": "小盘盘",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "xpanpan.site",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 27
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "xsjyy.js",
+    "domains": [
+      "www.sypfjy.com",
+      "www.whbzj.com"
+    ],
+    "status": "ok",
+    "detail": "列表 72 条",
+    "listCount": 72,
+    "tabs": 6,
+    "firstReqStatus": 200,
+    "totalMs": 885,
+    "title": "新视觉影院",
+    "style": "native",
+    "firstTitle": "余命一年买男人",
+    "reqCount": 1
+  },
+  {
+    "file": "xingya.js",
+    "domains": [
+      "app.whjzjx.cn",
+      "u.shytkjgs.com"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'token')",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 200,
+    "totalMs": 640,
+    "title": "星芽短劇",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "app.whjzjx.cn",
+        "code": 503,
+        "ms": 847
+      },
+      {
+        "d": "u.shytkjgs.com",
+        "code": 404,
+        "ms": 197
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "yhdm.js",
+    "domains": [
+      "yhdm.one",
+      "hd.ijycnd.com",
+      "hn.bfvvs.com",
+      "play.xluuss.com"
+    ],
+    "status": "ok",
+    "detail": "列表 24 条",
+    "listCount": 24,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 170,
+    "title": "樱花动漫",
+    "style": "native",
+    "firstTitle": " 超时空辉夜姬！ ",
+    "reqCount": 1
+  },
+  {
+    "file": "yiys.js",
+    "domains": [
+      "aleig4ah.yiys05.com"
+    ],
+    "status": "error",
+    "detail": "CERT_HAS_EXPIRED",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 538,
+    "reqCount": 2,
+    "probe": [
+      {
+        "d": "aleig4ah.yiys05.com",
+        "code": 0,
+        "err": "CERT_HAS_EXPIRED",
+        "ms": 80
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "xzys.js",
+    "domains": [
+      "xzys.fun"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 403,
+    "totalMs": 1341,
+    "title": "校长影视",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 5,
+    "probe": [
+      {
+        "d": "xzys.fun",
+        "code": 403,
+        "ms": 244
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "ysTV.js",
+    "domains": [
+      "api.yingshi.tv"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 50,
+    "title": "影视TV",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "api.yingshi.tv",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 34
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "ystt.js",
+    "domains": [
+      "ysttv.com"
+    ],
+    "status": "error",
+    "detail": "\"[object Object]\" is not valid JSON",
+    "listCount": 0,
+    "tabs": 11,
+    "firstReqStatus": null,
+    "totalMs": 1,
+    "title": "影视天堂",
+    "style": "native",
+    "reqCount": 0,
+    "probe": [
+      {
+        "d": "ysttv.com",
+        "code": 200,
+        "ms": 679
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "yunchao.js",
+    "domains": [
+      "www.pecc.xin",
+      "115.com"
+    ],
+    "status": "error",
+    "detail": "ENOTFOUND",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 207,
+    "title": "云巢",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "www.pecc.xin",
+        "code": 0,
+        "err": "ENOTFOUND",
+        "ms": 100
+      },
+      {
+        "d": "115.com",
+        "code": 200,
+        "ms": 961
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "yunpan8.js",
+    "domains": [
+      "yunpan8.cc"
+    ],
+    "status": "error",
+    "detail": "Cannot read properties of undefined (reading 'data')",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 403,
+    "totalMs": 150,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "yunpan8.cc",
+        "code": 403,
+        "ms": 59
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "wobg.js",
+    "domains": [
+      "jnczyl.top"
+    ],
+    "status": "error",
+    "detail": "ECONNREFUSED",
+    "listCount": 0,
+    "tabs": 8,
+    "firstReqStatus": 0,
+    "totalMs": 614,
+    "title": "正奕",
+    "style": "native",
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "jnczyl.top",
+        "code": 0,
+        "err": "AbortError",
+        "ms": 10001
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "yydsys.js",
+    "domains": [
+      "tv.yydsys.top"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 403,
+    "totalMs": 663,
+    "title": "多多影音",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 6,
+    "probe": [
+      {
+        "d": "tv.yydsys.top",
+        "code": 403,
+        "ms": 38
+      }
+    ],
+    "verdict": "source_bug"
+  },
+  {
+    "file": "yunpanres.js",
+    "domains": [
+      "res.yunpan.win"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 200,
+    "totalMs": 1433,
+    "title": "云盘资源网",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 6,
+    "probe": [
+      {
+        "d": "res.yunpan.win",
+        "code": 0,
+        "err": "ETIMEDOUT",
+        "ms": 253
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "zxzj.js",
+    "domains": [
+      "www.zxzj.run"
+    ],
+    "status": "ok",
+    "detail": "列表 12 条",
+    "listCount": 12,
+    "tabs": 6,
+    "firstReqStatus": 200,
+    "totalMs": 286,
+    "title": "在线之家",
+    "style": "native",
+    "firstTitle": "铁血战士：杀戮之地",
+    "reqCount": 1
+  },
+  {
+    "file": "zym.js",
+    "domains": [
+      "www.weisiwang.com"
+    ],
+    "status": "ok",
+    "detail": "列表 40 条",
+    "listCount": 40,
+    "tabs": 4,
+    "firstReqStatus": 200,
+    "totalMs": 895,
+    "title": "追影猫",
+    "style": "native",
+    "firstTitle": "野兽之心",
+    "reqCount": 1
+  },
+  {
+    "file": "symx.js",
+    "domains": [],
+    "status": "error",
+    "detail": "Unexpected end of JSON input",
+    "listCount": 0,
+    "tabs": 5,
+    "firstReqStatus": 0,
+    "totalMs": 32055,
+    "title": "山有木兮",
+    "style": "native",
+    "reqCount": 5
+  },
+  {
+    "file": "zero.js",
+    "domains": [
+      "zero.mitotv.com"
+    ],
+    "status": "error",
+    "detail": "EAI_AGAIN",
+    "listCount": 0,
+    "tabs": 0,
+    "firstReqStatus": 0,
+    "totalMs": 10023,
+    "reqCount": 1,
+    "probe": [
+      {
+        "d": "zero.mitotv.com",
+        "code": 0,
+        "err": "EAI_AGAIN",
+        "ms": 8855
+      }
+    ],
+    "verdict": "network_blocked"
+  },
+  {
+    "file": "ylys.js",
+    "domains": [
+      "www.ylys.tv"
+    ],
+    "status": "empty",
+    "detail": "请求成功但列表为空",
+    "listCount": 0,
+    "tabs": 6,
+    "firstReqStatus": 0,
+    "totalMs": 62147,
+    "title": "永乐影视",
+    "style": "native",
+    "firstTitle": "",
+    "reqCount": 6,
+    "probe": [
+      {
+        "d": "www.ylys.tv",
+        "code": 523,
+        "ms": 3451
+      }
+    ],
+    "verdict": "domain_dead"
+  }
+]
