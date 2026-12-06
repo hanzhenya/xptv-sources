@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-05T01:31:13.882Z",
-  "beijingTime": "2026-12-05 09:27",
+  "runAt": "2026-12-06T00:42:54.375Z",
+  "beijingTime": "2026-12-06 08:39",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
@@ -38,14 +38,13 @@
     "madou",
     "missav",
     "naixxzy",
-    "pornhub",
     "ppp",
+    "pornhub",
     "pppPorn",
     "xhamster",
     "xsjyy"
   ],
   "included": [
-    "avdb",
     "ppnix",
     "apple",
     "7sefun",
@@ -58,7 +57,9 @@
     "huya"
   ],
   "added": [],
-  "removed": [],
+  "removed": [
+    "avdb"
+  ],
   "skipped": [
     "4kav(排除名单)",
     "madou(排除名单)",

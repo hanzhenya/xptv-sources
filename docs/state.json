@@ -16,31 +16,31 @@
     },
     "avdb": {
       "hits": 0,
-      "misses": 2,
-      "included": true,
+      "misses": 3,
+      "included": false,
       "name": "avdb",
       "api": "csp_avdb",
       "lastOk": "2026-12-02 23:21",
       "mediaType": "m3u8",
       "listCount": 100,
       "lastDetail": "getPlayinfo 抛异常: No m3u8 URL found in page",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "getPlayinfo"
     },
     "ppnix": {
-      "hits": 31,
+      "hits": 32,
       "misses": 0,
       "included": true,
       "name": "PPnix",
       "api": "csp_ppnix",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "m3u8",
       "listCount": 24,
       "lastDetail": "清单+分片可播 (分片 65536B)"
     },
     "wwgz": {
       "hits": 0,
-      "misses": 4,
+      "misses": 5,
       "included": false,
       "name": "农民影视",
       "api": "csp_wwgz",
@@ -48,27 +48,27 @@
       "mediaType": "m3u8",
       "listCount": 30,
       "lastDetail": "HTTP 403 ",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "stream"
     },
     "apple": {
-      "hits": 31,
+      "hits": 32,
       "misses": 0,
       "included": true,
       "name": "小蘋果",
       "api": "csp_apple",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "m3u8",
       "listCount": 20,
       "lastDetail": "清单+分片可播 (分片 65536B, TS 0x47)"
     },
     "7sefun": {
-      "hits": 2,
+      "hits": 3,
       "misses": 0,
       "included": true,
       "name": "7sefun",
       "api": "csp_7sefun",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "mp4",
       "listCount": 20,
       "lastDetail": "mp4 流可播 (ftyp)",
@@ -76,12 +76,12 @@
       "lastStage": "getPlayinfo"
     },
     "kuaikaw": {
-      "hits": 10,
+      "hits": 11,
       "misses": 0,
       "included": true,
       "name": "kuaikaw",
       "api": "csp_kuaikaw",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "mp4",
       "listCount": 10,
       "lastDetail": "mp4 流可播 (ftyp)",
@@ -89,12 +89,12 @@
       "lastStage": "stream"
     },
     "rrmj": {
-      "hits": 4,
+      "hits": 5,
       "misses": 0,
       "included": true,
       "name": "rrmj",
       "api": "csp_rrmj",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "mp4",
       "listCount": 30,
       "lastDetail": "mp4 流可播 (ftyp)",
@@ -102,12 +102,12 @@
       "lastStage": "stream"
     },
     "huya": {
-      "hits": 3,
+      "hits": 4,
       "misses": 0,
       "included": true,
       "name": "huya",
       "api": "csp_huya",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "flv",
       "listCount": 120,
       "lastDetail": "FLV 直播流可播 (FLV header)",
@@ -115,12 +115,12 @@
       "lastStage": "stream"
     },
     "douyu": {
-      "hits": 11,
+      "hits": 12,
       "misses": 0,
       "included": true,
       "name": "斗鱼",
       "api": "csp_douyu",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "flv",
       "listCount": 8,
       "lastDetail": "FLV 直播流可播 (FLV header)",
@@ -128,7 +128,7 @@
       "lastStage": "getPlayinfo"
     },
     "4kav": {
-      "hits": 27,
+      "hits": 28,
       "misses": 0,
       "included": false,
       "name": "4k-av",
@@ -136,7 +136,7 @@
       "lastFail": "2026-11-12 12:46",
       "lastStage": "getCards",
       "lastDetail": "清单+分片可播 (分片 65536B)",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "m3u8",
       "listCount": 48
     },
@@ -172,11 +172,11 @@
     },
     "hdmoli": {
       "hits": 0,
-      "misses": 29,
+      "misses": 30,
       "included": false,
       "name": "hdmoli",
       "api": "csp_hdmoli",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "getPlayinfo",
       "lastDetail": "getPlayinfo 抛异常: ENOTFOUND"
     },
@@ -233,11 +233,11 @@
     },
     "zxzj": {
       "hits": 0,
-      "misses": 26,
+      "misses": 27,
       "included": false,
       "name": "zxzj",
       "api": "csp_zxzj",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "stream",
       "lastDetail": "返回 HTML 而非视频（多为防盗链/需登录/地址失效）"
     },
@@ -274,12 +274,12 @@
       "manualExclude": true
     },
     "huangguo": {
-      "hits": 27,
+      "hits": 28,
       "misses": 0,
       "included": true,
       "name": "huangguo",
       "api": "csp_huangguo",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "m3u8",
       "listCount": 42,
       "lastDetail": "清单+分片可播 (分片 65536B)"
@@ -307,23 +307,23 @@
       "lastDetail": "清单+分片可播 (分片 65536B, TS 0x47)"
     },
     "duboku": {
-      "hits": 27,
+      "hits": 28,
       "misses": 0,
       "included": true,
       "name": "独播库",
       "api": "csp_duboku",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "m3u8",
       "listCount": 48,
       "lastDetail": "清单+分片可播 (分片 65536B, TS 0x47)"
     },
     "meijumi": {
       "hits": 0,
-      "misses": 26,
+      "misses": 27,
       "included": false,
       "name": "meijumi",
       "api": "csp_meijumi",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "getPlayinfo",
       "lastDetail": "getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}"
     },
@@ -339,11 +339,11 @@
     },
     "pandatv": {
       "hits": 0,
-      "misses": 27,
+      "misses": 28,
       "included": false,
       "name": "pandatv",
       "api": "csp_pandatv",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "getPlayinfo",
       "lastDetail": "getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandaliv"
     },
@@ -373,7 +373,7 @@
     },
     "zym": {
       "hits": 0,
-      "misses": 7,
+      "misses": 8,
       "included": false,
       "name": "zym",
       "api": "csp_zym",
@@ -381,12 +381,12 @@
       "mediaType": "m3u8",
       "listCount": 40,
       "lastDetail": "HTTP 连接失败 UND_ERR_SOCKET",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "stream"
     },
     "yhdm": {
       "hits": 0,
-      "misses": 20,
+      "misses": 21,
       "included": false,
       "name": "yhdm",
       "api": "csp_yhdm",
@@ -394,7 +394,7 @@
       "mediaType": "m3u8",
       "listCount": 24,
       "lastDetail": "HTTP 403 ",
-      "lastFail": "2026-12-05 09:27",
+      "lastFail": "2026-12-06 08:39",
       "lastStage": "stream"
     },
     "age": {
@@ -411,12 +411,12 @@
       "listCount": 20
     },
     "ai": {
-      "hits": 12,
+      "hits": 13,
       "misses": 0,
       "included": true,
       "name": "ai",
       "api": "csp_ai",
-      "lastOk": "2026-12-05 09:27",
+      "lastOk": "2026-12-06 08:39",
       "mediaType": "m3u8",
       "listCount": 48,
       "lastDetail": "清单+分片可播 (分片 65536B, TS 0x47)",
@@ -447,5 +447,5 @@
       "lastDetail": "getPlayinfo 抛异常: Cannot read properties of null (reading 'match')"
     }
   },
-  "lastRun": "2026-12-05 09:27"
+  "lastRun": "2026-12-06 08:39"
 }
