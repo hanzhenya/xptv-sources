@@ -52,20 +52,21 @@
 <!-- AUTO:BEGIN -->
 > 🤖 本节由 `automation/auto-collect.js` 自动生成，**请勿手工编辑**（每天北京时间 03:00 更新）。
 
-**最近自动检测**：2026-12-07 08:44（北京时间） · 4 个上游仓库 / 上游 149 源 → 列表可用 34 → 播放可播 9 → 主订阅 **10 源** · 本次新增：无 · 移除：无 · 成人/网盘过滤 15 个
+**最近自动检测**：2026-12-08 14:17（北京时间） · 4 个上游仓库 / 上游 149 源 → 列表可用 31 → 播放可播 12 → 主订阅 **11 源** · 本次新增：愛壹帆 · 移除：无 · 成人/网盘过滤 11 个
 
 | 源名 | api | 流格式 | 列表条数 | 连续通过 | 状态 |
 |---|---|:---:|---:|:---:|:---:|
-| PPnix | `csp_ppnix` | m3u8 | 24 | 0 天 | ✅ |
-| 小蘋果 | `csp_apple` | m3u8 | 20 | 33 天 | ✅ |
-| 7sefun | `csp_7sefun` | mp4 | 20 | 0 天 | ✅ |
-| kuaikaw | `csp_kuaikaw` | mp4 | 10 | 12 天 | ✅ |
-| rrmj | `csp_rrmj` | mp4 | 30 | 6 天 | ✅ |
-| 斗鱼 | `csp_douyu` | flv | 8 | 13 天 | ✅ |
-| 独播库 | `csp_duboku` | m3u8 | 48 | 29 天 | ✅ |
-| huangguo | `csp_huangguo` | m3u8 | 42 | 29 天 | ✅ |
-| ai | `csp_ai` | m3u8 | 48 | 14 天 | ✅ |
-| huya | `csp_huya` | flv | 87 | 5 天 | ✅ |
+| PPnix | `csp_ppnix` | m3u8 | 24 | 1 天 | ✅ |
+| 小蘋果 | `csp_apple` | m3u8 | 20 | 34 天 | ✅ |
+| 7sefun | `csp_7sefun` | mp4 | 20 | 1 天 | ✅ |
+| kuaikaw | `csp_kuaikaw` | mp4 | 10 | 13 天 | ✅ |
+| rrmj | `csp_rrmj` | mp4 | 30 | 7 天 | ✅ |
+| 斗鱼 | `csp_douyu` | flv | 8 | 14 天 | ✅ |
+| 独播库 | `csp_duboku` | m3u8 | 48 | 30 天 | ✅ |
+| huangguo | `csp_huangguo` | m3u8 | 42 | 30 天 | ✅ |
+| ai | `csp_ai` | m3u8 | 48 | 15 天 | ✅ |
+| huya | `csp_huya` | flv | 120 | 6 天 | ✅ |
+| 愛壹帆 | `csp_iyftv` | m3u8 | 36 | 2 天 | ✅ |
 
 > 详细归因见 `docs/last-run.json` 与 `docs/result-<日期>-play.json`；手动复测命令见下方「常用操作」。
 <!-- AUTO:END -->
