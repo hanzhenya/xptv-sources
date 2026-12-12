@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-11T09:32:49.691Z",
-  "beijingTime": "2026-12-11 17:29",
+  "runAt": "2026-12-12T10:01:27.473Z",
+  "beijingTime": "2026-12-12 17:58",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
-  "listOk": 32,
-  "playOk": 9,
+  "listOk": 34,
+  "playOk": 10,
   "candidates": [
     "4kav",
     "7sefun",
@@ -17,12 +17,12 @@
     "hdmoli",
     "huangguo",
     "huya",
-    "iyftv",
     "kuaikaw",
     "meijumi",
     "pandatv",
     "ppnix",
     "rrmj",
+    "wwgz",
     "yhdm",
     "zxzj",
     "zym"
@@ -32,12 +32,13 @@
     "KoreaPornMovie",
     "alist_tvbox",
     "alist_xiaoya",
-    "avtoday",
     "beeg",
+    "avtoday",
     "hkdoll",
     "madou",
     "missav",
-    "pomo",
+    "naixxzy",
+    "pornhub",
     "ppp",
     "pppPorn",
     "xhamster",
@@ -56,9 +57,7 @@
     "huya"
   ],
   "added": [],
-  "removed": [
-    "愛壹帆"
-  ],
+  "removed": [],
   "skipped": [
     "4kav(排除名单)",
     "madou(排除名单)",
@@ -74,6 +73,7 @@
     "douyu",
     "duboku",
     "huangguo",
+    "huya",
     "kuaikaw",
     "ppnix",
     "rrmj"
@@ -82,10 +82,9 @@
     "7sefun": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[\"\"],\"headers\":[{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) C",
     "avdb": "getPlayinfo: getPlayinfo 抛异常: No m3u8 URL found in page",
     "hdmoli": "getPlayinfo: getPlayinfo 抛异常: ENOTFOUND",
-    "huya": "stream: HTTP 403 ",
-    "iyftv": "getCards: 列表为空 / 异常: Unexpected end of JSON input",
     "meijumi": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "pandatv": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandalive.co.kr\",\"User-Agent\":\"Mozi",
+    "wwgz": "stream: HTTP 403 ",
     "yhdm": "stream: HTTP 403 ",
     "zxzj": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "zym": "stream: HTTP 连接失败 UND_ERR_SOCKET"
