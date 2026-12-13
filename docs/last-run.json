@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-12T10:01:27.473Z",
-  "beijingTime": "2026-12-12 17:58",
+  "runAt": "2026-12-13T07:51:28.591Z",
+  "beijingTime": "2026-12-13 15:47",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
-  "listOk": 34,
-  "playOk": 10,
+  "listOk": 33,
+  "playOk": 9,
   "candidates": [
     "4kav",
     "7sefun",
@@ -41,13 +41,11 @@
     "pornhub",
     "ppp",
     "pppPorn",
-    "xhamster",
     "xsjyy"
   ],
   "included": [
     "ppnix",
     "apple",
-    "7sefun",
     "kuaikaw",
     "rrmj",
     "douyu",
@@ -57,7 +55,9 @@
     "huya"
   ],
   "added": [],
-  "removed": [],
+  "removed": [
+    "7sefun"
+  ],
   "skipped": [
     "4kav(排除名单)",
     "madou(排除名单)",
@@ -73,7 +73,6 @@
     "douyu",
     "duboku",
     "huangguo",
-    "huya",
     "kuaikaw",
     "ppnix",
     "rrmj"
@@ -82,11 +81,12 @@
     "7sefun": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[\"\"],\"headers\":[{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) C",
     "avdb": "getPlayinfo: getPlayinfo 抛异常: No m3u8 URL found in page",
     "hdmoli": "getPlayinfo: getPlayinfo 抛异常: ENOTFOUND",
+    "huya": "stream: HTTP 403 ",
     "meijumi": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "pandatv": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandalive.co.kr\",\"User-Agent\":\"Mozi",
     "wwgz": "stream: HTTP 403 ",
     "yhdm": "stream: HTTP 403 ",
     "zxzj": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
-    "zym": "stream: HTTP 连接失败 UND_ERR_SOCKET"
+    "zym": "stream: HTTP 404 "
   }
 }
