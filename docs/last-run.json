@@ -1,10 +1,10 @@
 {
-  "runAt": "2026-12-17T22:39:42.352Z",
-  "beijingTime": "2026-12-18 06:36",
+  "runAt": "2026-12-18T22:34:20.523Z",
+  "beijingTime": "2026-12-19 06:30",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
-  "listOk": 33,
+  "listOk": 32,
   "playOk": 12,
   "candidates": [
     "4kav",
@@ -24,8 +24,7 @@
     "rrmj",
     "wwgz",
     "yhdm",
-    "zxzj",
-    "zym"
+    "zxzj"
   ],
   "skippedPlay": [
     "EXPORNTOONS",
@@ -41,7 +40,7 @@
     "pornhub",
     "ppp",
     "pppPorn",
-    "xsjyy"
+    "xhamster"
   ],
   "included": [
     "ppnix",
@@ -52,9 +51,14 @@
     "duboku",
     "huangguo",
     "ai",
-    "huya"
+    "huya",
+    "wwgz",
+    "7sefun"
   ],
-  "added": [],
+  "added": [
+    "农民影视",
+    "7sefun"
+  ],
   "removed": [],
   "skipped": [
     "4kav(排除名单)",
@@ -84,7 +88,6 @@
     "meijumi": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "pandatv": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandalive.co.kr\",\"User-Agent\":\"Mozi",
     "yhdm": "stream: HTTP 403 ",
-    "zxzj": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
-    "zym": "stream: HTTP 连接失败 UND_ERR_SOCKET"
+    "zxzj": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}"
   }
 }
