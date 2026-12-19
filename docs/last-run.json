@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-18T22:34:20.523Z",
-  "beijingTime": "2026-12-19 06:30",
+  "runAt": "2026-12-19T21:49:58.146Z",
+  "beijingTime": "2026-12-20 05:46",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
-  "listOk": 32,
-  "playOk": 12,
+  "listOk": 33,
+  "playOk": 11,
   "candidates": [
     "4kav",
     "7sefun",
@@ -24,7 +24,8 @@
     "rrmj",
     "wwgz",
     "yhdm",
-    "zxzj"
+    "zxzj",
+    "zym"
   ],
   "skippedPlay": [
     "EXPORNTOONS",
@@ -37,10 +38,10 @@
     "madou",
     "missav",
     "naixxzy",
-    "pornhub",
     "ppp",
     "pppPorn",
-    "xhamster"
+    "xhamster",
+    "xsjyy"
   ],
   "included": [
     "ppnix",
@@ -55,10 +56,7 @@
     "wwgz",
     "7sefun"
   ],
-  "added": [
-    "农民影视",
-    "7sefun"
-  ],
+  "added": [],
   "removed": [],
   "skipped": [
     "4kav(排除名单)",
@@ -70,7 +68,6 @@
   "aborted": false,
   "okKeys": [
     "4kav",
-    "7sefun",
     "ai",
     "apple",
     "douyu",
@@ -83,11 +80,13 @@
     "wwgz"
   ],
   "failedStages": {
+    "7sefun": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[\"\"],\"headers\":[{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) C",
     "avdb": "getPlayinfo: getPlayinfo 抛异常: No m3u8 URL found in page",
     "hdmoli": "getPlayinfo: getPlayinfo 抛异常: ENOTFOUND",
     "meijumi": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "pandatv": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandalive.co.kr\",\"User-Agent\":\"Mozi",
     "yhdm": "stream: HTTP 403 ",
-    "zxzj": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}"
+    "zxzj": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
+    "zym": "stream: HTTP 连接失败 UND_ERR_SOCKET"
   }
 }
