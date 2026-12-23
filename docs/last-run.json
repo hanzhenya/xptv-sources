@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-22T23:40:21.612Z",
-  "beijingTime": "2026-12-23 07:36",
+  "runAt": "2026-12-23T23:38:41.442Z",
+  "beijingTime": "2026-12-24 07:34",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
@@ -29,11 +29,12 @@
     "zym"
   ],
   "skippedPlay": [
+    "EXPORNTOONS",
     "KoreaPornMovie",
     "alist_tvbox",
     "alist_xiaoya",
-    "beeg",
     "avtoday",
+    "beeg",
     "hkdoll",
     "madou",
     "missav",
@@ -41,7 +42,6 @@
     "pornhub",
     "ppp",
     "pppPorn",
-    "xhamster",
     "xsjyy"
   ],
   "included": [
@@ -53,11 +53,12 @@
     "duboku",
     "huangguo",
     "ai",
-    "huya",
     "wwgz"
   ],
   "added": [],
-  "removed": [],
+  "removed": [
+    "huya"
+  ],
   "skipped": [
     "4kav(排除名单)",
     "madou(排除名单)",
