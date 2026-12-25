@@ -52,19 +52,19 @@
 <!-- AUTO:BEGIN -->
 > 🤖 本节由 `automation/auto-collect.js` 自动生成，**请勿手工编辑**（每天北京时间 03:00 更新）。
 
-**最近自动检测**：2026-12-25 07:17（北京时间） · 4 个上游仓库 / 上游 149 源 → 列表可用 34 → 播放可播 11 → 主订阅 **9 源** · 本次新增：无 · 移除：无 · 成人/网盘过滤 13 个
+**最近自动检测**：2026-12-26 07:13（北京时间） · 4 个上游仓库 / 上游 149 源 → 列表可用 34 → 播放可播 10 → 主订阅 **9 源** · 本次新增：无 · 移除：无 · 成人/网盘过滤 14 个
 
 | 源名 | api | 流格式 | 列表条数 | 连续通过 | 状态 |
 |---|---|:---:|---:|:---:|:---:|
-| PPnix | `csp_ppnix` | m3u8 | 24 | 18 天 | ✅ |
-| 小蘋果 | `csp_apple` | m3u8 | 20 | 51 天 | ✅ |
-| kuaikaw | `csp_kuaikaw` | mp4 | 10 | 30 天 | ✅ |
-| rrmj | `csp_rrmj` | mp4 | 30 | 15 天 | ✅ |
-| 斗鱼 | `csp_douyu` | flv | 8 | 31 天 | ✅ |
-| 独播库 | `csp_duboku` | m3u8 | 48 | 47 天 | ✅ |
-| huangguo | `csp_huangguo` | m3u8 | 42 | 47 天 | ✅ |
-| ai | `csp_ai` | m3u8 | 48 | 32 天 | ✅ |
-| 农民影视 | `csp_wwgz` | m3u8 | 30 | 8 天 | ✅ |
+| PPnix | `csp_ppnix` | m3u8 | 24 | 19 天 | ✅ |
+| 小蘋果 | `csp_apple` | m3u8 | 20 | 52 天 | ✅ |
+| kuaikaw | `csp_kuaikaw` | mp4 | 10 | 31 天 | ✅ |
+| rrmj | `csp_rrmj` | mp4 | 30 | 16 天 | ✅ |
+| 斗鱼 | `csp_douyu` | flv | 8 | 32 天 | ✅ |
+| 独播库 | `csp_duboku` | m3u8 | 48 | 48 天 | ✅ |
+| huangguo | `csp_huangguo` | m3u8 | 42 | 48 天 | ✅ |
+| ai | `csp_ai` | m3u8 | 48 | 33 天 | ✅ |
+| 农民影视 | `csp_wwgz` | m3u8 | 30 | 9 天 | ✅ |
 
 > 详细归因见 `docs/last-run.json` 与 `docs/result-<日期>-play.json`；手动复测命令见下方「常用操作」。
 <!-- AUTO:END -->
