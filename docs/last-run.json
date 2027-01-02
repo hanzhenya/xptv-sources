@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-31T23:59:48.164Z",
-  "beijingTime": "2027-01-01 07:55",
+  "runAt": "2027-01-02T00:23:16.055Z",
+  "beijingTime": "2027-01-02 08:18",
   "mode": "live",
   "upstreamTotal": 149,
   "upstreamRepos": 4,
   "listOk": 33,
-  "playOk": 9,
+  "playOk": 10,
   "candidates": [
     "4kav",
     "7sefun",
@@ -38,10 +38,10 @@
     "madou",
     "missav",
     "naixxzy",
-    "pomo",
     "pornhub",
+    "pppPorn",
     "ppp",
-    "pppPorn"
+    "xhamster"
   ],
   "included": [
     "ppnix",
@@ -57,7 +57,6 @@
   "added": [],
   "removed": [],
   "skipped": [
-    "4kav(排除名单)",
     "madou(排除名单)",
     "hohoj(已手工移除)",
     "ppp(已手工移除)"
@@ -65,22 +64,22 @@
   "suspicious": false,
   "aborted": false,
   "okKeys": [
-    "4kav",
+    "ai",
     "apple",
     "douyu",
     "duboku",
     "huangguo",
+    "huya",
     "kuaikaw",
     "ppnix",
     "rrmj",
     "wwgz"
   ],
   "failedStages": {
+    "4kav": "getCards: 列表为空 / 异常: TIMEOUT; ERR_INVALID_URL",
     "7sefun": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[\"\"],\"headers\":[{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) C",
-    "ai": "getPlayinfo: getPlayinfo 抛异常: Cannot read properties of null (reading '1')",
     "avdb": "getPlayinfo: getPlayinfo 抛异常: No m3u8 URL found in page",
     "hdmoli": "getPlayinfo: getPlayinfo 抛异常: ENOTFOUND",
-    "huya": "stream: HTTP 连接失败 UND_ERR_SOCKET",
     "meijumi": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[]}",
     "pandatv": "getPlayinfo: getPlayinfo 未返回有效地址 / 返回: {\"urls\":[null],\"headers\":[{\"Referer\":\"https://m.pandalive.co.kr/\",\"Origin\":\"https://m.pandalive.co.kr\",\"User-Agent\":\"Mozi",
     "wfm": "getPlayinfo: getPlayinfo 抛异常: Cannot read properties of null (reading 'match')",
